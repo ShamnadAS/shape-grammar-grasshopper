@@ -1,0 +1,10 @@
+{
+  "python.analysis.extraPaths": [
+    "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\site-stubs",
+    "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\site-rhinopython",
+    "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\site-rhinoghpython",
+    "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\site-interop",
+    "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\site-envs\\default-z8d4685F"
+  ],
+  "python.defaultInterpreterPath": "C:\\Users\\Shamnad\\.rhinocode\\py39-rh8\\python.exe"
+}

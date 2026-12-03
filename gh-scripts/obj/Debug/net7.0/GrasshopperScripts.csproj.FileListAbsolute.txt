@@ -1,0 +1,12 @@
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.csproj.AssemblyReference.cache
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.AssemblyInfoInputs.cache
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.AssemblyInfo.cs
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.csproj.CoreCompileInputs.cache
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\bin\Debug\net7.0\GrasshopperScripts.deps.json
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\bin\Debug\net7.0\GrasshopperScripts.dll
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\bin\Debug\net7.0\GrasshopperScripts.pdb
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.dll
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\refint\GrasshopperScripts.dll
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\GrasshopperScripts.pdb
+C:\Users\Shamnad\Desktop\Shape grammar\gh-scripts\obj\Debug\net7.0\ref\GrasshopperScripts.dll
